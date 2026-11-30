@@ -1,6 +1,5 @@
 # Online Store 🏬
 
-
 A Java-based online store application for shoppers to browse and buy products, intended for developers who want to run, study, or extend it.
 
 ## Features
@@ -48,9 +47,12 @@ This project is licensed under the [MIT License](LICENSE) - see the `LICENSE` fi
 
 ## 👤 Author
 
+---
+Credit to the [CodeWithMosh](https://youtube.com/@programmingwithmosh?si=hJX1_Pjis8x_YVAd) YouTube channel for 
+[Spring Boot Tutorial for Beginners Course](https://youtu.be/gJrjgg1KVL4), which I used as a learning resource for this project.
+
 GitHub: [@chathuranga-K](https://github.com/chathuranga-K)
 
----
 <a href="https://www.linkedin.com/in/chathurang" target="_blank">
  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
